@@ -4,9 +4,6 @@ Turn two LinkedIn profiles into a specific, human warm intro message that cites 
 
 Built for the **AI OpenBuild** hackathon (Devpost).
 
-## Live Demo
-[Add your Streamlit Community Cloud link here after deploying]
-
 ## Features
 - Analyzes two profiles for concrete overlapping points
 - Generates a natural warm intro message that must reference real details
